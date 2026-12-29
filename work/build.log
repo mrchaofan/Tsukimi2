@@ -1,0 +1,21 @@
+CREATED 01    /    头部   ·   FACE 9
+CREATED 02    /    短发与发夹   ·   HAIR 10
+CREATED 03    /    水手服   ·   UNIFORM 27
+HAND EULER 2
+CREATED 04    /    手与腿鞋   ·   LIMBS 50
+CHARACTER 96 [-0.24088287 -0.13309066  0.        ] [0.24088287 0.17692867 1.62395084]
+/Users/mi/Desktop/Tsukimi2/work/build.py:69: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world=bpy.data.worlds.new("柔灰天光");scene.world.use_nodes=True
+/Users/mi/Desktop/Tsukimi2/work/build.py:81: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  neutral=bpy.data.materials.new('暖灰影棚');neutral.use_nodes=True
+00:05.558  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p0.png'
+00:08.966  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p1.png'
+00:11.868  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p2.png'
+00:18.579  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p3.png'
+00:21.719  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p4.png'
+00:24.429  render           | Saved: '/Users/mi/Desktop/Tsukimi2/work/p5.png'
+Info: No new files have been packed
+Info: Saved as "Tsukimi.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

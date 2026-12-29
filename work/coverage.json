@@ -1,0 +1,63 @@
+{
+  "status": "INSUFFICIENT",
+  "usable": [
+    "front",
+    "oblique",
+    "profile"
+  ],
+  "targets": {
+    "front": [
+      "bob",
+      "brow",
+      "eyes.distance",
+      "heels",
+      "jaw",
+      "moon",
+      "mouth.width",
+      "nose.width",
+      "pleats",
+      "socks"
+    ],
+    "oblique": [
+      "cheek",
+      "ear",
+      "jaw",
+      "lashes",
+      "pins"
+    ],
+    "profile": [
+      "bob",
+      "ear",
+      "eye.depth",
+      "jaw",
+      "lips.profile",
+      "nose.profile",
+      "pins",
+      "scarf",
+      "shoes"
+    ]
+  },
+  "coverage": {
+    "front": [
+      "front"
+    ],
+    "oblique": [],
+    "profile": [
+      "profile"
+    ]
+  },
+  "missing_angles": [
+    "oblique"
+  ],
+  "missing_parts": [],
+  "unresolved": {},
+  "holdouts": [],
+  "issues": [
+    {
+      "code": "OFF_AXIS",
+      "view": "oblique",
+      "message": "可信角区间未落入单一平视基准，保留可辨部位"
+    }
+  ],
+  "copies": {}
+}

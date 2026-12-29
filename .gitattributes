@@ -1,0 +1,10 @@
+* text=auto
+*.blend binary
+*.glb binary
+*.png binary
+/index.html -text -diff linguist-generated=true
+/work/viewer/stage.bundle.js -diff linguist-generated=true
+/trajectory/** -text
+/trajectory/index.html -diff linguist-generated=true
+/trajectory/*.jsonl linguist-generated=true
+/work/*.log -text linguist-generated=true

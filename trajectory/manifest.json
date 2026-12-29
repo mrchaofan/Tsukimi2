@@ -1,0 +1,115 @@
+{
+  "title": "根据参考图生成鬼怪3D模型 (2)",
+  "query": "根据参考图生成3d模型 注意她是鬼 身子反的是正常的\n",
+  "fork_thread_id": "01a2c2ca-3f61-7c21-80ce-3302aa188e66",
+  "source_thread_id": "01a2c26a-a2b2-7110-ab43-b5b0d5efa4dc",
+  "start": "2026-12-29T23:28:21.607+08:00",
+  "end": "2026-12-30T00:33:24.132+08:00",
+  "scope": "第一条用户提问至该轮完成，排除第二条提问和后续记录",
+  "sources": {
+    "main": [
+      "01a2c26a-a2b2-7110-ab43-b5b0d5efa4dc",
+      "01a2c26a-b055-7a52-91e8-d9cb03e01df4"
+    ],
+    "uniform": [
+      "01a2c26b-2ea3-7ac2-ad60-dd882b6a6fd7",
+      "01a2c26b-2ecc-7683-a1eb-7bbbf116a9d3"
+    ],
+    "legs": [
+      "01a2c26b-6118-7c21-94bc-bd282007f6ce",
+      "01a2c26b-643a-7d80-a97b-5b859ada5637"
+    ],
+    "hair": [
+      "01a2c26b-bd5c-7f60-95c6-246a3fb65285",
+      "01a2c26b-c311-7971-acd8-5a2cbb67494a"
+    ]
+  },
+  "counts": {
+    "main": {
+      "responses": 107,
+      "tools": 106,
+      "images": 27,
+      "usage": {
+        "input_tokens": 10459579,
+        "cached_input_tokens": 10300181,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 36890,
+        "reasoning_output_tokens": 4439,
+        "total_tokens": 10496469
+      }
+    },
+    "uniform": {
+      "responses": 64,
+      "tools": 63,
+      "images": 6,
+      "usage": {
+        "input_tokens": 3502524,
+        "cached_input_tokens": 3439522,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22527,
+        "reasoning_output_tokens": 3908,
+        "total_tokens": 3525051
+      }
+    },
+    "legs": {
+      "responses": 31,
+      "tools": 30,
+      "images": 6,
+      "usage": {
+        "input_tokens": 1261263,
+        "cached_input_tokens": 1226159,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12787,
+        "reasoning_output_tokens": 986,
+        "total_tokens": 1274050
+      }
+    },
+    "hair": {
+      "responses": 32,
+      "tools": 31,
+      "images": 6,
+      "usage": {
+        "input_tokens": 1338893,
+        "cached_input_tokens": 1302925,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12401,
+        "reasoning_output_tokens": 1969,
+        "total_tokens": 1351294
+      }
+    }
+  },
+  "total_usage": {
+    "input_tokens": 16562259,
+    "cached_input_tokens": 16268787,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 84605,
+    "reasoning_output_tokens": 11302,
+    "total_tokens": 16646864
+  },
+  "source_truncated_tool_results": [
+    [
+      "main",
+      20
+    ],
+    [
+      "main",
+      69
+    ],
+    [
+      "main",
+      143
+    ],
+    [
+      "main",
+      172
+    ],
+    [
+      "main",
+      188
+    ],
+    [
+      "main",
+      573
+    ]
+  ]
+}

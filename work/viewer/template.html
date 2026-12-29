@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src blob: data:; img-src blob: data:;">
+<title>TSUKIMI · 月见</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#292934;--ink-muted:#62616a;--line:rgba(56,55,75,.15);--pad:clamp(18px,3vw,50px);--foot:max(24px,env(safe-area-inset-bottom))}
+html,body{margin:0;width:100%;height:100%;overflow:hidden}
+body{color:var(--ink);background:radial-gradient(ellipse 67% 89% at 48% 42%,#f9f8f6,#e9e7e7 62%,#d6d4d7 100%);font:13px -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;user-select:none;-webkit-user-select:none}
+button{color:inherit;border:none;font:inherit;cursor:pointer;background:none;transition:color .22s,background-color .22s;display:flex;justify-content:center;align-items:center;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:2px solid #866435;outline-offset:4px}
+button:disabled{opacity:.38;cursor:default}
+button:enabled:hover{background:#e4e1e3}
+button[aria-pressed=true],button[aria-pressed=true]:enabled:hover{background:var(--ink);color:#fdfbf8}
+svg{display:block;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px}
+#stage{position:absolute;inset:0;touch-action:none;cursor:grab;overflow:hidden}
+#stage:active{cursor:grabbing}
+canvas{display:block;width:100%;height:100%;outline:none}
+header{position:absolute;top:max(var(--pad),env(safe-area-inset-top));left:var(--pad);right:var(--pad);display:flex;justify-content:space-between;align-items:center;pointer-events:none}
+h1{display:flex;align-items:center;gap:12px;letter-spacing:.24em;text-indent:.24em;font:500 18px/1 Georgia,'Times New Roman',serif;letter-spacing:.22em;margin:0}
+h1 svg{width:27px;height:27px;fill:#ae8850;stroke:none}
+nav,aside{padding:5px;display:flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:35px;box-shadow:0 5px 18px #241d2808;background:#faf9f8d9;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);pointer-events:auto}
+aside button{width:38px;height:38px;border-radius:50%}
+nav{position:absolute;left:50%;transform:translateX(-50%);bottom:var(--foot);width:max-content}
+nav button{height:40px;padding:0 23px;letter-spacing:.07em;text-indent:.07em;border-radius:21px}
+#hint{position:absolute;left:var(--pad);bottom:calc(var(--foot) + 17px);color:var(--ink-muted);font-size:12px;letter-spacing:.035em;pointer-events:none;transition:opacity .2s}nav:not(:has(button[data-view]:not([data-view=face])[aria-pressed=true])) ~ #hint{opacity:0}
+#status{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:14px;text-align:center;line-height:1.75;letter-spacing:.06em}
+#status[aria-busy=true]::before{content:"";display:block;width:25px;height:25px;border-radius:50%;border:2px solid #ae885050;border-top-color:#a48555;margin:0 auto 18px;animation:turn .96s linear infinite}
+@keyframes turn{100%{transform:rotate(360deg)}}
+@media(max-width:960px),(pointer:coarse){#hint{display:none}}
+@media(max-width:560px),(max-height:540px){:root{--pad:15px;--foot:max(14px,env(safe-area-inset-bottom))}h1{font-size:15px;gap:7px}h1 svg{width:23px;height:23px}nav button{padding:0 clamp(10px,4.5vw,22px);height:38px}aside button{width:34px;height:34px}}
+@media(max-height:440px) and (min-width:620px){nav{left:auto;right:var(--pad);transform:none;flex-direction:column}nav button{padding:0 12px}}
+#reference{position:absolute;top:0;bottom:0;left:0;width:40%;margin:0;padding:0;align-items:center;justify-content:center;background:#c6c3c7;overflow:hidden}
+#reference:not([hidden]){display:flex}
+#reference img{display:block;height:auto;width:100%;max-height:100%;object-fit:contain}
+body.compare #stage{left:40%}
+body.compare #hint{display:none}
+#reference figcaption{position:absolute;bottom:var(--foot);left:var(--pad);letter-spacing:.2em;font-size:12px}
+@media(max-width:740px){#reference{width:100%;height:44%;bottom:auto}#reference figcaption{font-size:10px;left:14px;bottom:9px}body.compare #stage{left:0;top:44%}}
+@media(max-width:360px){h1{font-size:12px;letter-spacing:.1em}aside button{width:29px}}
+</style>
+<!-- %%LICENSE%% -->
+</head>
+<body>
+<main id="stage" aria-label="月见三维模型"></main>
+<figure id="reference" hidden><img alt="原始正面和侧面设计图" src="data:image/png;base64,%%ORIGINAL%%"><figcaption>参考图</figcaption></figure>
+<header>
+<h1><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M18 2A14 14 0 1 0 30 19A11.6 11.6 0 1 1 18 2Z"/></svg>TSUKIMI</h1>
+<aside aria-label="场景控制">
+<button id="ref" title="参考图对照" aria-label="参考图对照" disabled aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M12 4v16m-9-5 4-4 5 5m3-5 2 2 3-4"/></svg></button>
+<button id="clay" title="灰模" aria-label="灰模" disabled aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18Z" fill="currentColor"/><path d="M6 10Q7 7 9 7"/></svg></button>
+<button id="spin" type="button" disabled title="自动旋转" aria-label="自动旋转" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M5.4 7.5C3.3 8.35 2 9.58 2 11c0 2.53 4.48 4.6 10 4.6S22 13.53 22 11c0-1.42-1.3-2.65-3.4-3.5M9 12.6l3 3-3 3M12 4v5.5"/></svg></button>
+<button id="home" type="button" disabled title="复位" aria-label="复位"><svg viewBox="0 0 24 24"><path d="M4 4v5h5M4.26 9a8.2 8.2 0 1 1 .16 6"/></svg></button>
+</aside>
+</header>
+<nav aria-label="预设视角">
+<button data-view="front" disabled aria-pressed="true">正面</button>
+<button data-view="side" disabled aria-pressed="false">侧面</button>
+<button data-view="back" disabled aria-pressed="false">背面</button>
+<button data-view="face" disabled aria-pressed="false">面部</button>
+</nav>
+<div id="hint">拖动旋转　滚轮缩放　右键平移</div>
+<div id="status" role="status" aria-busy="true">正在载入模型</div>
+<script id="binary" type="application/octet-stream">%%GLB%%</script>
+<script>%%JS%%</script>
+</body>
+</html>

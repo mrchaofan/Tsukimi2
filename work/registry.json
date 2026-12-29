@@ -1,0 +1,163 @@
+{
+  "scope": "full",
+  "required_parts": [
+    "eyes.distance",
+    "nose.profile",
+    "jaw",
+    "ear",
+    "bob",
+    "pins"
+  ],
+  "files": [
+    {
+      "id": "A",
+      "path": "参考图.png",
+      "digest": "deb435af92d809f3487e507d84246abed4d9aa2c9716ca7ea955704007585e4d",
+      "size": [
+        1360,
+        1536
+      ],
+      "regions": [
+        "front",
+        "profile"
+      ]
+    },
+    {
+      "id": "B",
+      "path": "work/oblique.png",
+      "digest": "f6106314ab453ff861f4ac15c62d5b16a0539d5088791a2a3905a681360a39a8",
+      "size": [
+        1312,
+        1199
+      ],
+      "regions": [
+        "oblique"
+      ]
+    }
+  ],
+  "views": [
+    {
+      "id": "front",
+      "kind": "ai",
+      "origin": "original",
+      "pixels": "front",
+      "mirrored": false,
+      "crop": [
+        0,
+        0,
+        680,
+        1536
+      ],
+      "baseline_visible": true,
+      "camera": {
+        "yaw": -0.055751800537109375,
+        "elevation": -0.015177726745605469,
+        "roll": -0.4990025550661995,
+        "yaw_range": [
+          -1.2430534362792969,
+          2.2359619140625
+        ],
+        "elevation_range": [
+          -1.5985403060913086,
+          2.744537353515625
+        ],
+        "stable": true,
+        "proof": "work/calibration.json#front"
+      },
+      "parts": {
+        "eyes.distance": "DESIGN",
+        "mouth.width": "DESIGN",
+        "nose.width": "DESIGN",
+        "jaw": "DESIGN",
+        "bob": "DESIGN",
+        "brow": "DESIGN",
+        "moon": "DESIGN",
+        "pleats": "DESIGN",
+        "socks": "DESIGN",
+        "heels": "DESIGN"
+      },
+      "inputs": []
+    },
+    {
+      "id": "profile",
+      "kind": "ai",
+      "origin": "original",
+      "pixels": "profile",
+      "mirrored": false,
+      "crop": [
+        680,
+        0,
+        1360,
+        1536
+      ],
+      "baseline_visible": true,
+      "camera": {
+        "yaw": 89.13105010986328,
+        "elevation": 0.7117795944213867,
+        "roll": 1.2219795791136379,
+        "yaw_range": [
+          83.25073623657227,
+          96.92618942260742
+        ],
+        "elevation_range": [
+          -3.9932308197021484,
+          3.5532913208007812
+        ],
+        "stable": true,
+        "proof": "work/calibration.json#profile"
+      },
+      "parts": {
+        "eye.depth": "DESIGN",
+        "nose.profile": "DESIGN",
+        "lips.profile": "DESIGN",
+        "ear": "DESIGN",
+        "bob": "DESIGN",
+        "jaw": "DESIGN",
+        "pins": "DESIGN",
+        "scarf": "DESIGN",
+        "shoes": "DESIGN"
+      },
+      "inputs": []
+    },
+    {
+      "id": "oblique",
+      "kind": "ai",
+      "origin": "supplement",
+      "pixels": "oblique",
+      "mirrored": false,
+      "crop": [
+        0,
+        0,
+        1312,
+        1199
+      ],
+      "baseline_visible": true,
+      "camera": {
+        "yaw": 31.272430419921875,
+        "elevation": -3.645787239074707,
+        "roll": 0.8641586604484748,
+        "yaw_range": [
+          27.757171630859375,
+          39.993492126464844
+        ],
+        "elevation_range": [
+          -5.921789169311523,
+          1.3450679779052734
+        ],
+        "stable": true,
+        "proof": "work/calibration.json#oblique"
+      },
+      "parts": {
+        "jaw": "DESIGN",
+        "ear": "DESIGN",
+        "pins": "DESIGN",
+        "cheek": "DESIGN",
+        "lashes": "DESIGN"
+      },
+      "inputs": [
+        "front",
+        "profile"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+00:00.660  blend            | Read blend: "/Users/mi/Desktop/Tsukimi2/Tsukimi.blend"
+Reopen 96 triangles 1005478 bounds error 0.0 {'helix.png': [512, 512, True], 'iris.png': [768, 768, True], 'skin.png': [1024, 1280, True], '夜墨 · 丝缕 2048': [2048, 512, True]}
+INFO Draco is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_draco_bridge.dylib
+INFO MeshOptimizer is available, use library at /Applications/Blender.app/Contents/Resources/5.2/scripts/addons_core/io_scene_gltf2/libbf_intern_meshopt_bridge.dylib
+00:27:42 | INFO: Starting glTF 2.0 export
+00:27:42 | INFO: Extracting primitive: 01   月见  ·  面部与颈线
+00:27:42 | INFO: Primitives created: 2
+00:27:42 | INFO: Extracting primitive: 上睫  ·  右
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 上睫  ·  左
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 上衣  /  Hem selvage
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 上衣  /  Sailor blouse
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 下睫  ·  右
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 下睫  ·  左
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 丝边  /  Rolled edge L
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 丝边  /  Rolled edge R
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Apron
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Apron.001
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Collar
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Collar.001
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Collar.002
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Collar.003
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Upper
+00:27:42 | INFO: Primitives created: 1
+00:27:42 | INFO: Extracting primitive: 便鞋 · Upper.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 内衬  /  Lining
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 分缝 · 发夹侧
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 分缝 · 散发侧
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 叠跟 · Heel
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 叠跟 · Heel.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 后跟 · Centre seam
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 后跟 · Centre seam.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 底片 · Lift
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 底片 · Lift.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 手 · Relaxed
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 手 · Relaxed.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 月光 · 双金夹
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 水手领  /  Mitred double braid
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 沿条 · Piping
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 沿条 · Piping.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 沿条 · Piping.002
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 沿条 · Piping.003
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 泡袖  /  Gathered sleeve A
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 泡袖  /  Gathered sleeve B
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 浮丝 · 发夹侧
+00:27:43 | INFO: Primitives created: 4
+00:27:43 | INFO: Extracting primitive: 浮丝 · 散发侧
+00:27:43 | INFO: Primitives created: 4
+00:27:43 | INFO: Extracting primitive: 滚边 · Moccasin
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 滚边 · Moccasin.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 甲床 · Nails
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 甲床 · Nails.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 百褶裙  /  Twenty knife pleats
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 眼球  ·  右
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 眼球  ·  左
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 短发 · 发夹侧
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 短发 · 散发侧
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 空气刘海 · 眉间
+00:27:43 | INFO: Primitives created: 3
+00:27:43 | INFO: Extracting primitive: 纤眉  ·  右
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 纤眉  ·  左
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 结边  /  Silk binding
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 缝线 · Binding
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 缝线 · Binding.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 缝线 · Binding.002
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 缝线 · Binding.003
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 腿部 · Knee
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 腿部 · Knee.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 衣领  /  Piping
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 袖口  /  Edge A
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 袖口  /  Edge B
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 袖口  /  Striped cuff A
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 袖口  /  Striped cuff B
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 袖缝  /  Sleeve A
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 袖缝  /  Sleeve B
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 裙摆  /  Turned edge
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 金月  /  Crescent emblem
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 金月  /  Goldwork
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 钱币槽 · Keeper
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 钱币槽 · Keeper.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 钱币槽 · Lip
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 钱币槽 · Lip.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 长袜 · 32 rib
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 长袜 · 32 rib.001
+00:27:43 | INFO: Primitives created: 2
+00:27:43 | INFO: Extracting primitive: 鞋底 · Welt
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞋底 · Welt.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞋面 · Saddle stitching
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞋面 · Saddle stitching.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.002
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.003
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.004
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.005
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.006
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Edge.007
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Strap
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鞍带 · Strap.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 领巾  /  Scarf border
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 领巾  /  Scarf border.001
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 领巾  /  Scarf L
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 领巾  /  Scarf R
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 领结  /  Silk knot
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 飘带  /  Tail L
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 飘带  /  Tail R
+00:27:43 | INFO: Primitives created: 1
+00:27:43 | INFO: Extracting primitive: 鬓角 · 右
+00:27:43 | INFO: Primitives created: 4
+00:27:43 | INFO: Extracting primitive: 鬓角 · 左
+00:27:43 | INFO: Primitives created: 4
+00:27:43 | INFO: Finished glTF 2.0 export in 0.8950650691986084 s
+
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit

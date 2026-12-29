@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 写实人脸还原"
+  short_description: "统一多视角设计参考，用官方头模分部位自动试改并核验写实人脸"
+  default_prompt: "请用 $blender-portrait-fit 按全部参考图选择官方头模，分部位自动修形并复验。"

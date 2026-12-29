@@ -1,0 +1,103 @@
+00:00.664  blend            | Read blend: "/Users/mi/Desktop/Tsukimi2/Tsukimi.blend"
+00:28:28 | INFO: Data are loaded, start creating Blender stuff
+00:28:28 | INFO: Blender create Mesh node 01   月见  ·  面部与颈线
+00:28:28 | INFO: Blender create Mesh node 上睫  ·  右
+00:28:28 | INFO: Blender create Mesh node 上睫  ·  左
+00:28:28 | INFO: Blender create Mesh node 上衣  /  Hem selvage
+00:28:28 | INFO: Blender create Mesh node 上衣  /  Sailor blouse
+00:28:28 | INFO: Blender create Mesh node 下睫  ·  右
+00:28:28 | INFO: Blender create Mesh node 下睫  ·  左
+00:28:28 | INFO: Blender create Mesh node 丝边  /  Rolled edge L
+00:28:28 | INFO: Blender create Mesh node 丝边  /  Rolled edge R
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Apron
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Apron.001
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Collar
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Collar.001
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Collar.002
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Collar.003
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Upper
+00:28:28 | INFO: Blender create Mesh node 便鞋 · Upper.001
+00:28:28 | INFO: Blender create Mesh node 内衬  /  Lining
+00:28:28 | INFO: Blender create Mesh node 分缝 · 发夹侧
+00:28:28 | INFO: Blender create Mesh node 分缝 · 散发侧
+00:28:28 | INFO: Blender create Mesh node 叠跟 · Heel
+00:28:28 | INFO: Blender create Mesh node 叠跟 · Heel.001
+00:28:28 | INFO: Blender create Mesh node 后跟 · Centre seam
+00:28:28 | INFO: Blender create Mesh node 后跟 · Centre seam.001
+00:28:28 | INFO: Blender create Mesh node 底片 · Lift
+00:28:28 | INFO: Blender create Mesh node 底片 · Lift.001
+00:28:28 | INFO: Blender create Mesh node 手 · Relaxed
+00:28:28 | INFO: Blender create Mesh node 手 · Relaxed.001
+00:28:28 | INFO: Blender create Mesh node 月光 · 双金夹
+00:28:28 | INFO: Blender create Mesh node 水手领  /  Mitred double braid
+00:28:28 | INFO: Blender create Mesh node 沿条 · Piping
+00:28:28 | INFO: Blender create Mesh node 沿条 · Piping.001
+00:28:28 | INFO: Blender create Mesh node 沿条 · Piping.002
+00:28:28 | INFO: Blender create Mesh node 沿条 · Piping.003
+00:28:28 | INFO: Blender create Mesh node 泡袖  /  Gathered sleeve A
+00:28:28 | INFO: Blender create Mesh node 泡袖  /  Gathered sleeve B
+00:28:28 | INFO: Blender create Mesh node 浮丝 · 发夹侧
+00:28:28 | INFO: Blender create Mesh node 浮丝 · 散发侧
+00:28:29 | INFO: Blender create Mesh node 滚边 · Moccasin
+00:28:29 | INFO: Blender create Mesh node 滚边 · Moccasin.001
+00:28:29 | INFO: Blender create Mesh node 甲床 · Nails
+00:28:29 | INFO: Blender create Mesh node 甲床 · Nails.001
+00:28:29 | INFO: Blender create Mesh node 百褶裙  /  Twenty knife pleats
+00:28:29 | INFO: Blender create Mesh node 眼球  ·  右
+00:28:29 | INFO: Blender create Mesh node 眼球  ·  左
+00:28:29 | INFO: Blender create Mesh node 短发 · 发夹侧
+00:28:29 | INFO: Blender create Mesh node 短发 · 散发侧
+00:28:29 | INFO: Blender create Mesh node 空气刘海 · 眉间
+00:28:29 | INFO: Blender create Mesh node 纤眉  ·  右
+00:28:29 | INFO: Blender create Mesh node 纤眉  ·  左
+00:28:29 | INFO: Blender create Mesh node 结边  /  Silk binding
+00:28:29 | INFO: Blender create Mesh node 缝线 · Binding
+00:28:29 | INFO: Blender create Mesh node 缝线 · Binding.001
+00:28:29 | INFO: Blender create Mesh node 缝线 · Binding.002
+00:28:29 | INFO: Blender create Mesh node 缝线 · Binding.003
+00:28:29 | INFO: Blender create Mesh node 腿部 · Knee
+00:28:29 | INFO: Blender create Mesh node 腿部 · Knee.001
+00:28:29 | INFO: Blender create Mesh node 衣领  /  Piping
+00:28:29 | INFO: Blender create Mesh node 袖口  /  Edge A
+00:28:29 | INFO: Blender create Mesh node 袖口  /  Edge B
+00:28:29 | INFO: Blender create Mesh node 袖口  /  Striped cuff A
+00:28:29 | INFO: Blender create Mesh node 袖口  /  Striped cuff B
+00:28:29 | INFO: Blender create Mesh node 袖缝  /  Sleeve A
+00:28:29 | INFO: Blender create Mesh node 袖缝  /  Sleeve B
+00:28:29 | INFO: Blender create Mesh node 裙摆  /  Turned edge
+00:28:29 | INFO: Blender create Mesh node 金月  /  Crescent emblem
+00:28:29 | INFO: Blender create Mesh node 金月  /  Goldwork
+00:28:29 | INFO: Blender create Mesh node 钱币槽 · Keeper
+00:28:29 | INFO: Blender create Mesh node 钱币槽 · Keeper.001
+00:28:29 | INFO: Blender create Mesh node 钱币槽 · Lip
+00:28:29 | INFO: Blender create Mesh node 钱币槽 · Lip.001
+00:28:29 | INFO: Blender create Mesh node 长袜 · 32 rib
+00:28:29 | INFO: Blender create Mesh node 长袜 · 32 rib.001
+00:28:29 | INFO: Blender create Mesh node 鞋底 · Welt
+00:28:29 | INFO: Blender create Mesh node 鞋底 · Welt.001
+00:28:29 | INFO: Blender create Mesh node 鞋面 · Saddle stitching
+00:28:29 | INFO: Blender create Mesh node 鞋面 · Saddle stitching.001
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.001
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.002
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.003
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.004
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.005
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.006
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Edge.007
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Strap
+00:28:29 | INFO: Blender create Mesh node 鞍带 · Strap.001
+00:28:29 | INFO: Blender create Mesh node 领巾  /  Scarf border
+00:28:29 | INFO: Blender create Mesh node 领巾  /  Scarf border.001
+00:28:29 | INFO: Blender create Mesh node 领巾  /  Scarf L
+00:28:29 | INFO: Blender create Mesh node 领巾  /  Scarf R
+00:28:29 | INFO: Blender create Mesh node 领结  /  Silk knot
+00:28:29 | INFO: Blender create Mesh node 飘带  /  Tail L
+00:28:29 | INFO: Blender create Mesh node 飘带  /  Tail R
+00:28:29 | INFO: Blender create Mesh node 鬓角 · 右
+00:28:29 | INFO: Blender create Mesh node 鬓角 · 左
+00:28:29 | INFO: glTF import finished in 1.11s
+evaluated extrema max 0.0 96 96
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:31:22)
+
+Blender quit
